@@ -29,7 +29,7 @@
     "node-fetch": "^2.6.7",
     "pako": "^1.0.10",
     "powerbi-client": "^2.8.0",
-    "rimraf": "^3.0.0",
+    "rimraf": "^6.1.5",
     "route-async": "^1.0.5",
     "superagent": "^5.1.0",
     "zlib": "^1.0.5"

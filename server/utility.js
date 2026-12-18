@@ -20,7 +20,7 @@
 
 const fs = require("fs");
 const fetch = require('node-fetch');
-const rimraf = require('rimraf');
+const { rimraf } = require('rimraf');
 const readline = require('readline');
 const crypto = require('crypto');
 const pako = require('pako')
@@ -43,10 +43,10 @@ module.exports = {
 
 async function clearFolder(folder) {
     return new Promise((resolve, reject) => {
-        rimraf(folder + '/*', function () {
+        rimraf(folder + '/*', { glob: true }).then(function () {
             console.log('clear output foler done');
             resolve();
-        });
+        }, reject);
     });
 }
 
